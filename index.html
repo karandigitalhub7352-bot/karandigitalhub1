@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KDH | Royal Golden Panel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = { darkMode: 'class' }
+    </script>
+    <style>
+        @keyframes scroll-text { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+        .animate-notification { display: inline-block; white-space: nowrap; animation: scroll-text 25s linear infinite; }
+        
+        /* Golden Theme Styles */
+        .gold-gradient { background: linear-gradient(135deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C); }
+        .gold-text { background: linear-gradient(to right, #BF953F, #FCF6BA, #AA771C); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        /* Priyanka's Birthday Banner Styles */
+        .birthday-banner { display: none; background: linear-gradient(45deg, #000, #BF953F); color: #FFD700; text-align: center; padding: 15px; font-weight: 900; border-bottom: 3px solid #BF953F; font-size: 1.2rem; }
+    </style>
+</head>
+<body class="bg-[#fcfaf2] dark:bg-slate-950 font-sans transition-colors duration-500">
+
+    <div id="bdayBanner" class="birthday-banner shadow-2xl">
+        <i class="fas fa-birthday-cake mr-2"></i> ✨ HAPPY BIRTHDAY PRIYANKA! ✨ <i class="fas fa-heart text-red-600"></i>
+    </div>
+
+    <div class="gold-gradient text-black py-2 overflow-hidden shadow-md border-b border-yellow-600">
+        <div class="max-w-full overflow-hidden relative flex items-center">
+            <div class="absolute left-0 z-10 bg-black text-[#FFD700] px-4 py-1 font-black text-[10px] uppercase tracking-widest flex items-center shadow-lg">
+                <i class="fas fa-crown mr-2"></i> VIP Updates
+            </div>
+            <div class="animate-notification font-extrabold text-sm ml-36 uppercase">
+                ✨ Karan Digital Hub: Aay, Jati, Niwas, PAN Card aur Insurance ki Premium Suvidhayein | Call: 7352775924 ✨
+            </div>
+        </div>
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md px-6 py-4 flex justify-between items-center border-b-2 border-yellow-500/30">
+        <div class="flex items-center gap-3">
+            <div class="gold-gradient text-black w-10 h-10 flex items-center justify-center rounded-lg font-black shadow-lg">K</div>
+            <div>
+                <h1 class="text-xl font-black gold-text tracking-tighter leading-none">KARAN DIGITAL HUB</h1>
+                <p class="text-[10px] font-bold text-gray-500 dark:text-gray-400 uppercase tracking-widest">Premium Services</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="toggleTheme()" class="p-2 w-10 h-10 rounded-full bg-black dark:bg-white text-yellow-500 dark:text-black shadow-lg border border-yellow-500/20 transition">
+                <i id="theme-icon" class="fas fa-moon"></i>
+            </button>
+            <button onclick="toggleAdmin()" class="gold-gradient text-black p-2 w-10 h-10 rounded-full shadow-lg border border-black/10 transition">
+                <i class="fas fa-user-shield"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main id="userPanel" class="max-w-6xl mx-auto p-4 md:p-8">
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10 text-center">
+            <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-xl border border-yellow-500/20 group hover:bg-yellow-500/5 transition">
+                <i class="fas fa-id-card text- group-hover:gold-gradient 3xl gold-text mb-2 block"></i>
+                <p class="text-[10px] font-black dark:text-white uppercase tracking-widest">Certificates</p>
+            </div>
+            <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-xl border border-yellow-500/20 group hover:bg-yellow-500/5 transition">
+                <i class="fas fa-shield-alt text-3xl gold-text mb-2 block"></i>
+                <p class="text-[10px] font-black dark:text-white uppercase tracking-widest">Insurance</p>
+            </div>
+            <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-xl border border-yellow-500/20 group hover:bg-yellow-500/5 transition">
+                <i class="fas fa-file-invoice text-3xl gold-text mb-2 block"></i>
+                <p class="text-[10px] font-black dark:text-white uppercase tracking-widest">PAN Card</p>
+            </div>
+            <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-xl border border-yellow-500/20 group hover:bg-yellow-500/5 transition">
+                <i class="fas fa-university text-3xl gold-text mb-2 block"></i>
+                <p class="text-[10px] font-black dark:text-white uppercase tracking-widest">Banking</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="space-y-6">
+                <div class="bg-black rounded-[2rem] p-8 text-white shadow-[0_10px_40px_rgba(191,149,63,0.3)] border border-yellow-600/50">
+                    <h3 class="text-xl font-black gold-text mb-6 uppercase tracking-widest border-b border-yellow-600/20 pb-2 italic">Official Business</h3>
+                    <div class="space-y-6">
+                        <a href="tel:7352775924" class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 gold-gradient rounded-xl flex items-center justify-center text-black shadow-lg group-hover:scale-105 transition"><i class="fas fa-phone-alt"></i></div>
+                            <div><p class="text-[10px] text-yellow-500 font-bold uppercase tracking-widest">Call Support</p><p class="font-bold tracking-tight">7352775924</p></div>
+                        </a>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 gold-gradient rounded-xl flex items-center justify-center text-black shadow-lg"><i class="fas fa-map-marker-alt"></i></div>
+                            <div><p class="text-[10px] text-yellow-500 font-bold uppercase tracking-widest">Official Pata</p><p class="font-bold text-sm tracking-tight">Aurangabad, Bihar</p></div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-yellow-600/30 text-center">
+                        <p class="text-[10px] font-bold uppercase text-gray-400 mb-1 tracking-widest">Payment UPI ID</p>
+                        <p class="gold-text font-black text-xs">7352775924-11@ybl</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2">
+                <div class="bg-white dark:bg-slate-900 rounded-[2.5rem] shadow-2xl p-8 md:p-12 border border-yellow-500/10">
+                    <h2 class="text-3xl font-black dark:text-white mb-8 gold-text uppercase italic tracking-tighter">Premium Service Form</h2>
+                    
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="text" id="name" class="w-full bg-gray-50 dark:bg-slate-800 p-4 rounded-xl outline-none dark:text-white border border-gray-200 dark:border-slate-700 focus:border-yellow-500 transition" placeholder="Aapka Naam">
+                            <input type="tel" id="phone" class="w-full bg-gray-50 dark:bg-slate-800 p-4 rounded-xl outline-none dark:text-white border border-gray-200 dark:border-slate-700 focus:border-yellow-500 transition" placeholder="Mobile Number">
+                        </div>
+
+                        <select id="service" class="w-full bg-gray-50 dark:bg-slate-800 p-4 rounded-xl outline-none dark:text-white border border-gray-200 dark:border-slate-700 font-bold text-xs uppercase tracking-widest">
+                            <option>Aay, Jati aur Niwas Praman Patra</option>
+                            <option>Naya PAN Card / Correction</option>
+                            <option>Bike & Car Insurance</option>
+                            <option>SBI CSP / Banking Services</option>
+                        </select>
+
+                        <textarea id="msg" rows="4" class="w-full bg-gray-50 dark:bg-slate-800 p-4 rounded-xl outline-none dark:text-white border border-gray-200 dark:border-slate-700 focus:border-yellow-500 transition" placeholder="Aapko kya help chahiye? Detail mein likhein..."></textarea>
+
+                        <button type="button" onclick="sendToWhatsApp()" class="w-full gold-gradient text-black font-black py-5 rounded-2xl shadow-xl hover:scale-[1.01] active:scale-95 transition-all text-lg uppercase tracking-tighter">
+                            <i class="fab fa-whatsapp text-2xl mr-2"></i> Submit via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-10">
+        <p class="gold-text font-black text-[10px] uppercase tracking-[0.5em]">&copy; 2026 Karan Digital Hub</p>
+    </footer>
+
+    <script>
+        // Check for Priyanka's B'day (April 25)
+        function checkBirthday() {
+            const today = new Date();
+            const date = today.getDate();
+            const month = today.getMonth() + 1; // April is 4
+            if (date === 25 && month === 4) {
+                document.getElementById('bdayBanner').style.display = 'block';
+            }
+        }
+        checkBirthday();
+
+        function toggleTheme() {
+            const html = document.documentElement;
+            const icon = document.getElementById('theme-icon');
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                icon.className = 'fas fa-moon';
+                localStorage.theme = 'light';
+            } else {
+                html.classList.add('dark');
+                icon.className = 'fas fa-sun';
+                localStorage.theme = 'dark';
+            }
+        }
+
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            document.getElementById('theme-icon').className = 'fas fa-sun';
+        }
+
+        function toggleAdmin() {
+            if(prompt("Enter Admin Password:") === "karan7352") {
+                alert("Welcome Karan Bhai! VIP Access Granted.");
+            }
+        }
+
+        function sendToWhatsApp() {
+            const n = document.getElementById('name').value;
+            const p = document.getElementById('phone').value;
+            const s = document.getElementById('service').value;
+            const m = document.getElementById('msg').value;
+            if(!n || !p) { alert("Bhai, Details zaroori hain!"); return; }
+            const text = `*-- KDH ROYAL REQUEST --*%0A*Name:* ${n}%0A*Phone:* ${p}%0A*Service:* ${s}%0A*Issue:* ${m}`;
+            window.open(`https://wa.me/917352775924?text=${text}`, '_blank');
+        }
+    </script>
+</body>
+</html>
